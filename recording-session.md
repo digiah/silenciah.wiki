@@ -19,3 +19,5 @@ Turn the recorder on, give the date and place or other identifying information t
 Repeat for each space
 
 Backup your sound files once you have recorded them and give them descriptive names.
+
+Next Step: [[creating the impulse response]]
