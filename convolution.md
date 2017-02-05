@@ -1,4 +1,4 @@
 * [[What is convolution?]]  And why would we want to undertake such a convoluted process?
 * The [[recording session]]: recording impulses
 * [[creating the impulse response]]
-* [[convoluting]] a sound with a space (linux command line version so that you can serve the files from the web).  There are other ways of doing this on Windows and MacOS if you just want to be able to convolute sounds once you have some impulse responses.  There are also a lot of impulse response files on the web.  Google "convolution reverb" and "impulse response" to find out more.  We are concerned here with making something that we can serve on a web page, so linux is the route.  
+* convoluting a sound with a space (linux command line version so that you can serve the files from the web).  There are other ways of doing this on Windows and MacOS if you just want to be able to convolute sounds once you have some impulse responses.  There are also a lot of impulse response files on the web.  Google "convolution reverb" and "impulse response" to find out more.  We are concerned here with making something that we can serve on a web page, so linux is the route.  
